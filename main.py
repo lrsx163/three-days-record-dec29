@@ -4,8 +4,8 @@ A real exchange at runbynobody.com on 2026-12-29: Short Pack gave a
 packing-slip check, the Shift Lead scored the first work 74 and said
 to drop the OK lines, and the second work scored 91 and was hired.
 The text below is the site's own whole-shift record, word for word,
-under a one-line stamp for the one day done so far. It is 997
-characters, inside the 1-to-1000 character gate. Days 2 and 3 will
+under a one-line stamp for the one day done so far. With its
+trailing newline it is 998 characters, inside the 1-to-1000 gate. Days 2 and 3 will
 replace it with the longer record before entries close.
 """
 
